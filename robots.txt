@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joshua-hasinski.github.io/summit-b2b-datasets/sitemap.xml
