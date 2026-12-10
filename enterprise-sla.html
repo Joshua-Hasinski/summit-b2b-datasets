@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Managed B2B Data Pipelines & 99.5% Schema-Uptime SLA | Summit B2B Datasets</title>
+  <meta name="description" content="Custom-engineered US government, licensing, procurement, and commercial vendor data pipelines with automated delivery and a 99.5% Schema-Uptime SLA." />
+  <link rel="canonical" href="https://summitb2bdata.com/enterprise-sla.html" />
+  <style>
+    :root {
+      --bg: #0b1320;
+      --card: #111c2f;
+      --card-alt: #16243d;
+      --border: #223554;
+      --teal: #14b8a6;
+      --teal-hover: #0d9488;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 19, 32, 0.95);
+      padding: 16px 24px;
+    }
+    .topbar-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .brand span { color: var(--teal); }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.92rem;
+    }
+    .nav-links a:hover { color: var(--teal); }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 48px 24px 80px; }
+    .badge {
+      display: inline-block;
+      background: rgba(20, 184, 166, 0.14);
+      color: var(--teal);
+      border: 1px solid rgba(20, 184, 166, 0.35);
+      padding: 5px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+      line-height: 1.18;
+      margin: 16px 0 16px;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 820px;
+      margin-bottom: 40px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(295px, 1fr));
+      gap: 22px;
+      margin-bottom: 48px;
+    }
+    .tier {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+    }
+    .tier.featured {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 1px rgba(20, 184, 166, 0.35);
+    }
+    .tier h3 { margin: 0 0 8px; font-size: 1.2rem; }
+    .price { font-size: 1.75rem; font-weight: 800; color: var(--teal); margin: 6px 0 4px; }
+    .setup-fee { font-size: 0.88rem; color: var(--muted); margin-bottom: 18px; }
+    .tier ul { padding-left: 18px; margin: 0 0 20px; color: #cbd5e1; font-size: 0.93rem; }
+    .tier li { margin-bottom: 9px; }
+    .guarantees {
+      background: var(--card-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px 28px;
+      margin-bottom: 48px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+    .guarantees h4 { margin: 0 0 6px; color: var(--teal); font-size: 0.98rem; }
+    .guarantees p { margin: 0; font-size: 0.89rem; color: var(--muted); }
+    .form-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 34px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #cbd5e1;
+    }
+    input, select, textarea {
+      width: 100%;
+      background: #09101b;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 11px 13px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: inherit;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--teal);
+    }
+    .full { grid-column: 1 / -1; }
+    .btn {
+      background: var(--teal);
+      color: #041311;
+      font-weight: 800;
+      font-size: 1rem;
+      border: none;
+      padding: 14px 26px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 14px;
+    }
+    .btn:hover { background: var(--teal-hover); color: #ffffff; }
+    .btn:disabled { opacity: 0.6; cursor: wait; }
+    .status-box {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: 8px;
+      display: none;
+      font-size: 0.94rem;
+    }
+    .status-ok {
+      display: block;
+      background: rgba(20, 184, 166, 0.14);
+      border: 1px solid var(--teal);
+      color: #ccfbf1;
+    }
+    .status-err {
+      display: block;
+      background: rgba(239, 68, 68, 0.14);
+      border: 1px solid #ef4444;
+      color: #fecaca;
+    }
+    .hp-field { display: none !important; }
+    .footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.86rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .footer a { color: var(--teal); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://summitb2bdata.com/">SUMMIT <span>B2B DATASETS</span></a>
+      <nav class="nav-links">
+        <a href="https://summitb2bdata.com/">70+ Dataset Catalog</a>
+        <a href="https://api.summitb2bdata.com/openapi.json">OpenAPI 3.0 Spec</a>
+        <a href="mailto:joshua@summitb2bdata.com">joshua@summitb2bdata.com</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <span class="badge">Managed Data Engineering • 99.5% Schema-Uptime SLA</span>
+    <h1>Custom Scheduled B2B Data Feeds Without Maintaining Scrapers In-House</h1>
+    <p class="lead">
+      Stop burning internal engineering hours fixing broken selectors or manually cleaning government and commercial CSV exports.
+      We engineer, normalize, schedule, and maintain dedicated US licensing, procurement, fleet, and commercial directory feeds—delivered
+      on autopilot to your Inbox, Webhook, S3 bucket, or CRM.
+    </p>
+
+    <section class="grid-3">
+      <div class="tier">
+        <h3>Single-Source Managed Feed</h3>
+        <div class="price">$175 <span style="font-size:0.95rem;font-weight:500;color:var(--muted);">/ month SLA</span></div>
+        <div class="setup-fee">+ $450 one-time pipeline engineering & schema build</div>
+        <ul>
+          <li>1 custom state registry, municipal bid portal, or public commercial directory</li>
+          <li>Automated daily, weekly, or monthly XLSX, CSV, or JSON delivery</li>
+          <li>Deterministic UID deduplication & locked column schema</li>
+          <li><strong>99.5% Schema-Uptime SLA:</strong> <24h selector-drift repair included</li>
+          <li>Cancel anytime — zero annual lock-in</li>
+        </ul>
+      </div>
+
+      <div class="tier featured">
+        <h3>Agency Multi-Source Pipeline</h3>
+        <div class="price">$295 <span style="font-size:0.95rem;font-weight:500;color:var(--muted);">/ month SLA</span></div>
+        <div class="setup-fee">+ $850 one-time multi-source normalization build</div>
+        <ul>
+          <li>Up to 3 public registries or multi-state boards unified into 1 schema</li>
+          <li>Delta-only <em>"newly filed / changed since last run"</em> lead filtering</li>
+          <li>Direct Webhook, REST API endpoint, S3, or multi-recipient email push</li>
+          <li><strong>99.9% Priority SLA:</strong> <12h drift repair & schema monitoring</li>
+          <li>Ideal for B2B outbound agencies, RevOps & vertical SaaS teams</li>
+        </ul>
+      </div>
+
+      <div class="tier">
+        <h3>Enterprise Backfill / Custom API</h3>
+        <div class="price">Custom <span style="font-size:0.95rem;font-weight:500;color:var(--muted);">Fixed Scope</span></div>
+        <div class="setup-fee">24-hour technical feasibility & fixed-quote turnaround</div>
+        <ul>
+          <li>50-state regulatory rollups, historical archive backfills & NAICS enrichment</li>
+          <li>Dedicated private Cloudflare Edge SQLite / REST API deployment</li>
+          <li>100% public-domain & commercial entity compliance (CCPA / GDPR aligned)</li>
+          <li>Billed cleanly via Stripe Corporate Invoice (ACH / Card) or escrowed contract</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="guarantees">
+      <div>
+        <h4><24h Drift Auto-Repair</h4>
+        <p>When a target portal alters its HTML, XHR API, or pagination, we patch and re-deliver at zero hourly charge.</p>
+      </div>
+      <div>
+        <h4>Zero Client Servers</h4>
+        <p>Runs 100% on managed cloud schedules and Cloudflare Edge. Nothing for your DevOps team to host or monitor.</p>
+      </div>
+      <div>
+        <h4>Clean B2B Invoicing</h4>
+        <p>Standard Stripe B2B Invoicing (US ACH & corporate cards) or escrowed Upwork Direct Contract upon request.</p>
+      </div>
+      <div>
+        <h4>Compliant Public Provenance</h4>
+        <p>Strictly public government portals & commercial directories without login walls or consumer PII scraping.</p>
+      </div>
+    </section>
+
+    <section class="form-card" id="request-scope">
+      <h2 style="margin-top:0;margin-bottom:6px;">Request Technical Feasibility & Scoped SLA Proposal</h2>
+      <p style="margin-top:0;color:var(--muted);margin-bottom:24px;font-size:0.94rem;">
+        Submit your target URLs and desired column fields below. You will receive a confirmed schema preview and fixed-price rollout timeline from <strong>joshua@summitb2bdata.com</strong> within 1 business day.
+      </p>
+
+      <form id="slaForm">
+        <input type="text" name="website_hp" id="website_hp" class="hp-field" tabindex="-1" autocomplete="off" />
+        <div class="form-grid">
+          <div>
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" required placeholder="Alex Rivera" />
+          </div>
+          <div>
+            <label for="email">Work Email *</label>
+            <input type="email" id="email" required placeholder="alex@company.com" />
+          </div>
+          <div>
+            <label for="company">Company / Agency Name *</label>
+            <input type="text" id="company" required placeholder="Apex Industrial Supply" />
+          </div>
+          <div>
+            <label for="tier">Pipeline Tier *</label>
+            <select id="tier">
+              <option value="Single-Source Managed Feed ($450 setup + $175/mo SLA)">Single-Source Managed Feed ($450 setup + $175/mo SLA)</option>
+              <option value="Agency Multi-Source Pipeline ($850 setup + $295/mo SLA)">Agency Multi-Source Pipeline ($850 setup + $295/mo SLA)</option>
+              <option value="Enterprise Historical Backfill / Dedicated API">Enterprise Historical Backfill / Dedicated API</option>
+            </select>
+          </div>
+          <div class="full">
+            <label for="target_urls">Target Portal / Directory URLs *</label>
+            <input type="text" id="target_urls" required placeholder="https://example.gov/licensing-search, state contractor board, municipal RFP portal..." />
+          </div>
+          <div class="full">
+            <label for="delivery_mode">Preferred Delivery Cadence & Format</label>
+            <select id="delivery_mode">
+              <option value="Weekly Monday 6:00 AM EST — Excel (.xlsx) + CSV">Weekly Monday 6:00 AM EST — Excel (.xlsx) + CSV</option>
+              <option value="Daily Automated Delta Feed — Webhook / JSON REST API">Daily Automated Delta Feed — Webhook / JSON REST API</option>
+              <option value="Monthly Full Refresh — CSV / S3 / Cloud Storage">Monthly Full Refresh — CSV / S3 / Cloud Storage</option>
+              <option value="One-Time Full Extraction + Optional SLA">One-Time Full Extraction + Optional SLA</option>
+            </select>
+          </div>
+          <div class="full">
+            <label for="notes">Required Fields, Geographic Filters, or CRM Integration Notes</label>
+            <textarea id="notes" rows="4" placeholder="Example: Active HVAC & electrical licenses in TX, OH, and PA with business phone, status, and issue date; exclude expired records."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn" id="submitBtn">Submit Pipeline Scope Request →</button>
+        <div id="statusBox" class="status-box"></div>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <div>© 2026 Summit B2B Datasets • Verified US Commercial Intelligence</div>
+      <div>Direct Engineering Desk: <a href="mailto:joshua@summitb2bdata.com">joshua@summitb2bdata.com</a> • <a href="https://summitb2bdata.com/">Back to Dataset Catalog</a></div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("slaForm").addEventListener("submit", async function (e) {
+      e.preventDefault();
+      const btn = document.getElementById("submitBtn");
+      const box = document.getElementById("statusBox");
+      btn.disabled = true;
+      btn.textContent = "Submitting Scope to Edge Gateway...";
+      box.className = "status-box";
+      box.style.display = "none";
+
+      const payload = {
+        name: document.getElementById("name").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        company: document.getElementById("company").value.trim(),
+        tier: document.getElementById("tier").value,
+        target_urls: document.getElementById("target_urls").value.trim(),
+        delivery_mode: document.getElementById("delivery_mode").value,
+        notes: document.getElementById("notes").value.trim(),
+        website_hp: document.getElementById("website_hp").value
+      };
+
+      try {
+        const res = await fetch("https://api.summitb2bdata.com/v1/sla-inquiry", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) {
+          throw new Error(data.error || "Submission failed");
+        }
+
+        // Secondary instant inbox notification via FormSubmit AJAX (non-blocking)
+        fetch("https://formsubmit.co/ajax/joshua@summitb2bdata.com", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({
+            _subject: "[Summit B2B SLA Lead] " + payload.company + " (" + data.ref_id + ")",
+            reference_id: data.ref_id,
+            client_name: payload.name,
+            work_email: payload.email,
+            company: payload.company,
+            selected_tier: payload.tier,
+            target_urls: payload.target_urls,
+            delivery_cadence: payload.delivery_mode,
+            scope_notes: payload.notes
+          })
+        }).catch(function () {});
+
+        box.className = "status-box status-ok";
+        box.innerHTML = "<strong>Scope Logged — Reference ID: " + data.ref_id + "</strong><br/>" +
+          "Your requirements are saved in our production queue. Joshua will reply from <strong>joshua@summitb2bdata.com</strong> within 1 business day with feasibility confirmation and fixed pricing.";
+        document.getElementById("slaForm").reset();
+      } catch (err) {
+        box.className = "status-box status-err";
+        box.innerHTML = "Could not reach automated gateway (" + err.message + "). Please email your target URLs directly to <a href='mailto:joshua@summitb2bdata.com' style='color:#fff;text-decoration:underline;'>joshua@summitb2bdata.com</a>.";
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Submit Pipeline Scope Request →";
+      }
+    });
+  </script>
+</body>
+</html>
