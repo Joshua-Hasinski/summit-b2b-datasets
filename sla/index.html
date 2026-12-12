@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Level Agreement (SLA) &amp; Care Plans | Summit B2B Datasets</title>
+  <meta name="description" content="99.5% Edge API & Weekly B2B Data-Feed Uptime SLA across FMCSA, State Contractors, Government RFPs, and Commercial Registries, plus Binary DNS/DMARC Care Plans.">
+  <link rel="canonical" href="https://summitb2bdata.com/sla">
+  <style>
+    :root {
+      --bg: #0B1120;
+      --card: #111827;
+      --border: #1E293B;
+      --accent: #14B8A6;
+      --accent-dim: rgba(20, 184, 166, 0.12);
+      --amber: #F59E0B;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0;
+    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 36px 20px 72px; }
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding-bottom: 28px; border-bottom: 1px solid var(--border); margin-bottom: 36px;
+      flex-wrap: wrap; gap: 12px;
+    }
+    .logo { font-weight: 800; font-size: 1.2rem; color: var(--text); text-decoration: none; letter-spacing: 0.3px; }
+    .logo span { color: var(--accent); }
+    .nav-links a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 0.92rem; }
+    .nav-links a:hover { color: var(--accent); }
+    .badge {
+      display: inline-block; background: var(--accent-dim); color: var(--accent);
+      border: 1px solid rgba(20, 184, 166, 0.35); font-size: 0.78rem; font-weight: 700;
+      padding: 4px 10px; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.7px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 2.1rem; line-height: 1.2; margin-bottom: 12px; }
+    .lead { color: var(--muted); font-size: 1.05rem; max-width: 780px; margin-bottom: 28px; }
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px; margin-bottom: 40px;
+    }
+    .kpi {
+      background: var(--card); border: 1px solid var(--border); border-top: 3px solid var(--accent);
+      padding: 18px; border-radius: 8px;
+    }
+    .kpi-num { font-size: 1.7rem; font-weight: 800; color: var(--accent); }
+    .kpi-title { font-weight: 700; font-size: 0.92rem; margin: 4px 0; }
+    .kpi-sub { color: var(--muted); font-size: 0.83rem; }
+    h2 {
+      font-size: 1.35rem; margin: 38px 0 14px; padding-bottom: 8px;
+      border-bottom: 1px solid var(--border); color: var(--text);
+    }
+    .table-wrap { overflow-x: auto; margin-bottom: 24px; }
+    table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 8px; overflow: hidden; }
+    th, td { padding: 13px 15px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.92rem; vertical-align: top; }
+    th { background: #1E293B; color: #E2E8F0; font-weight: 700; font-size: 0.84rem; text-transform: uppercase; letter-spacing: 0.4px; }
+    .price { color: var(--accent); font-weight: 800; white-space: nowrap; font-size: 1.02rem; }
+    code { background: #1E293B; color: #5EEAD4; padding: 2px 6px; border-radius: 4px; font-size: 0.85rem; }
+    .notice {
+      background: rgba(20, 184, 166, 0.08); border-left: 4px solid var(--accent);
+      padding: 16px 18px; border-radius: 6px; margin: 20px 0; font-size: 0.92rem;
+    }
+    .fence {
+      background: rgba(245, 158, 11, 0.08); border-left: 4px solid var(--amber);
+      padding: 16px 18px; border-radius: 6px; margin: 20px 0; font-size: 0.91rem; color: #E2E8F0;
+    }
+    .cta-box {
+      margin-top: 44px; background: linear-gradient(135deg, #111827, #0F172A);
+      border: 1px solid rgba(20, 184, 166, 0.4); border-radius: 10px; padding: 28px;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 18px;
+    }
+    .btn {
+      display: inline-block; background: var(--accent); color: #0B1120; font-weight: 800;
+      padding: 12px 22px; border-radius: 6px; text-decoration: none; font-size: 0.95rem;
+    }
+    .btn:hover { opacity: 0.92; }
+    ul.clauses { padding-left: 20px; color: var(--muted); font-size: 0.91rem; }
+    ul.clauses li { margin-bottom: 8px; }
+    ul.clauses strong { color: var(--text); }
+    footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.83rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="https://summitb2bdata.com" class="logo">SUMMIT <span>B2B DATASETS</span></a>
+      <div class="nav-links">
+        <a href="https://summitb2bdata.com">Catalog</a>
+        <a href="#data-sla">Data-Feed SLA</a>
+        <a href="#dns-care">DNS &amp; Static Care</a>
+        <a href="#credits">Credit Matrix</a>
+        <a href="https://api.summitb2bdata.com">Edge API</a>
+      </div>
+    </nav>
+
+    <div class="badge">Service Level Agreement &bull; v2026.12</div>
+    <h1>Automated B2B Data-Feed Uptime &amp; Infrastructure Care SLA</h1>
+    <p class="lead">Month-to-month production guarantees backing weekly deduplicated registry delta feeds on <code>api.summitb2bdata.com</code> (Cloudflare Global Edge D1) and binary SPF/DKIM/DMARC + static web reliability.</p>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-num">99.50%</div>
+        <div class="kpi-title">Edge API Monthly Uptime</div>
+        <div class="kpi-sub">&le; 3.65 hrs max unscheduled monthly downtime across all 5 production D1 verticals.</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">Mon 06:00 EST</div>
+        <div class="kpi-title">Weekly Delta Delivery</div>
+        <div class="kpi-sub">Net-new &amp; status-change records pushed every Monday via CSV/XLSX, Webhook, or API.</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">&le; 24 Bus. Hrs</div>
+        <div class="kpi-title">Self-Healing Parser SLA</div>
+        <div class="kpi-sub">Upstream government DOM changes patched automatically with locked v1 column names.</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-num">99.90%</div>
+        <div class="kpi-title">DNS &amp; Static Edge Care</div>
+        <div class="kpi-sub">Continuous SPF/DMARC drift alerts, TLS expiry guard, &amp; &le; 43.8m/mo static edge ceiling.</div>
+      </div>
+    </div>
+
+    <h2 id="data-sla">1. Weekly B2B Data-Feed &amp; Edge API Retainers</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Plan Tier</th>
+            <th>Monthly Fee</th>
+            <th>Included Verticals, Volume &amp; Delivery Guarantees</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Single-Vertical Delta SLA</strong></td>
+            <td class="price">$199 / mo</td>
+            <td>Choose 1 vertical (<em>FMCSA Motor Carriers, State Trade Contractors, Government RFPs, Commercial Entity Formations, or Specialty Registries</em>). Includes Monday 06:00 EST deduplicated delta CSV/XLSX + REST API key (up to <strong>25,000 records/mo</strong>) and locked backward-compatible schema.</td>
+          </tr>
+          <tr>
+            <td><strong>Multi-Vertical &amp; Webhook Pro</strong></td>
+            <td class="price">$299 / mo</td>
+            <td>Up to 3 verticals OR custom state, fleet-size, or license-class filters. Automated JSON/CSV webhook delivery + REST API access (up to <strong>100,000 records/mo</strong>) and 12-hour priority schema support.</td>
+          </tr>
+          <tr>
+            <td><strong>5-Vertical Enterprise Mirror</strong></td>
+            <td class="price">$499 / mo</td>
+            <td>All 5 Cloudflare D1 verticals (<strong>250,000+ records/mo</strong>), custom HubSpot/Salesforce/Snowflake schema projections, and dedicated high-throughput rate limits.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="notice">
+      <strong>Complimentary 50-Row Live Production Sample:</strong> Request a same-day 50-row delta sample from this week's live extraction run before subscribing — email <code>support@summitb2bdata.com</code> with your target state and vertical.
+    </div>
+
+    <h2 id="dns-care">2. Binary DNS, Email Deliverability &amp; Static Web Care Plans</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Infrastructure Tier</th>
+            <th>Rate</th>
+            <th>Deterministic Technical Scope</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>DNS / SPF / DMARC Hardening</strong></td>
+            <td class="price">$149 flat</td>
+            <td>One-time remediation: flattens SPF under RFC 7208's 10-lookup <code>permerror</code> cap, aligns DKIM selectors, upgrades <code>_dmarc</code> from missing/<code>p=none</code> to enforced <code>p=quarantine</code>/<code>p=reject</code> with RUA telemetry, and validates TLS/SSL chain within 24 business hours.</td>
+          </tr>
+          <tr>
+            <td><strong>DNS &amp; Deliverability Watchdog</strong></td>
+            <td class="price">$49 / mo</td>
+            <td>24/7 automated polling of SPF, DKIM, DMARC, MX, and SSL expiry (14-day pre-alert), monthly RUA spoofing digest, and <strong>99.90% DNS edge resolution SLA</strong>.</td>
+          </tr>
+          <tr>
+            <td><strong>Static Web, DNS &amp; Email Care</strong></td>
+            <td class="price">$99 / mo</td>
+            <td>Includes full <strong>$49/mo Watchdog</strong> + Cloudflare CDN/WAF static hosting protection (<strong>99.90% uptime</strong>), broken-link monitoring, and up to <strong>2 structured text, hours, PDF, or link updates per month</strong> (48-hr turnaround).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="fence" id="scope-fence">
+      <strong>Infrastructure Scope Fence:</strong> Care Plans strictly cover deterministic DNS/email authentication records, SSL/TLS certificates, static CDN availability, and up to 2 structured text/link edits per month. Custom graphic design, UI/UX redesigns, ad-hoc marketing copywriting, and WordPress/CMS plugin debugging are explicitly outside scope.
+    </div>
+
+    <h2 id="credits">3. Self-Executing Service Credit Matrix</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Monthly API Availability</th>
+            <th>Weekly Delta Delay (Past Mon 06:00 EST)</th>
+            <th>Automatic Next-Invoice Credit</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>99.00% &ndash; 99.49%</strong></td>
+            <td>Delayed <strong>&gt; 24 hours</strong></td>
+            <td class="price">10% Monthly Retainer Credit</td>
+          </tr>
+          <tr>
+            <td><strong>95.00% &ndash; 98.99%</strong></td>
+            <td>Delayed <strong>&gt; 72 hours</strong></td>
+            <td class="price">25% Monthly Retainer Credit</td>
+          </tr>
+          <tr>
+            <td><strong>&lt; 95.00%</strong></td>
+            <td>Delayed <strong>&gt; 5 business days</strong></td>
+            <td class="price">50% Monthly Retainer Credit (Cap)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>4. Force Majeure, Upstream Carve-Outs &amp; Governance</h2>
+    <ul class="clauses">
+      <li><strong>Upstream Government Portal Force Majeure:</strong> Outages, statutory maintenance windows, or IP blockades originating on third-party public-sector servers (e.g., USDOT FMCSA, state licensing boards, municipal RFP portals) lasting &gt;12 hours pause the weekly delta SLA timer without penalty while cached queries on <code>api.summitb2bdata.com</code> remain online.</li>
+      <li><strong>Maintenance Window:</strong> Announced Cloudflare D1 index maintenance &le;30 minutes on Sundays between 01:00–04:00 EST is excluded from downtime metrics.</li>
+      <li><strong>Liability Cap &amp; Cancellation:</strong> Service credits (capped at 50% of the affected month's retainer) are the sole and exclusive remedy for SLA variances. Month-to-month subscriptions may be canceled anytime before renewal with zero penalty.</li>
+    </ul>
+
+    <div class="cta-box">
+      <div>
+        <h3 style="margin-bottom: 4px;">Activate a Weekly Data-Feed Retainer or DNS Hardening Audit</h3>
+        <p style="color: var(--muted); font-size: 0.92rem;">Request a live 50-row vertical sample or a 24-hour SPF/DMARC domain diff.</p>
+      </div>
+      <a class="btn" href="mailto:support@summitb2bdata.com?subject=Summit%20B2B%20SLA%20Inquiry">Contact SLA Desk &rarr;</a>
+    </div>
+
+    <footer>
+      <div>&copy; 2026 Summit B2B Datasets &bull; <code>https://summitb2bdata.com</code></div>
+      <div>Edge Infrastructure: Cloudflare D1 (<code>api.summitb2bdata.com</code>) &bull; Cancel Anytime</div>
+    </footer>
+  </div>
+</body>
+</html>
